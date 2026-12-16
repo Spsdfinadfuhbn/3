@@ -1,0 +1,23 @@
+# Тестовая задача: abs над вектором длины 10 по адресам 1000..1009.
+# Результат записывается в исходный вектор. Ячейка 500 = 1000.
+- load_const: {address: 1000, value: 0}
+- load_const: {address: 1001, value: 15}
+- load_const: {address: 1002, value: -15}
+- load_const: {address: 1003, value: 300}
+- load_const: {address: 1004, value: -300}
+- load_const: {address: 1005, value: 4096}
+- load_const: {address: 1006, value: -4096}
+- load_const: {address: 1007, value: 1}
+- load_const: {address: 1008, value: -1}
+- load_const: {address: 1009, value: -777}
+- load_const: {address: 500, value: 1000}
+- abs: {offset: 0, src: 1000, ptr: 500}
+- abs: {offset: 1, src: 1001, ptr: 500}
+- abs: {offset: 2, src: 1002, ptr: 500}
+- abs: {offset: 3, src: 1003, ptr: 500}
+- abs: {offset: 4, src: 1004, ptr: 500}
+- abs: {offset: 5, src: 1005, ptr: 500}
+- abs: {offset: 6, src: 1006, ptr: 500}
+- abs: {offset: 7, src: 1007, ptr: 500}
+- abs: {offset: 8, src: 1008, ptr: 500}
+- abs: {offset: 9, src: 1009, ptr: 500}
