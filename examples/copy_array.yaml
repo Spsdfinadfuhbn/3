@@ -1,0 +1,24 @@
+# Копирование массива из 5 элементов: 1000..1004 -> 2000..2004.
+# Служебные ячейки: 500 - указатель на источник, 501 - на приёмник,
+# 502 - временное значение. Код программы занимает адреса 0..135.
+- load_const: {address: 1000, value: 11}
+- load_const: {address: 1001, value: -22}
+- load_const: {address: 1002, value: 33}
+- load_const: {address: 1003, value: -44}
+- load_const: {address: 1004, value: 55}
+- load_const: {address: 500, value: 1000}
+- read: {dest: 502, ptr: 500, offset: 0}
+- load_const: {address: 501, value: 2000}
+- write: {src: 502, ptr: 501}
+- read: {dest: 502, ptr: 500, offset: 1}
+- load_const: {address: 501, value: 2001}
+- write: {src: 502, ptr: 501}
+- read: {dest: 502, ptr: 500, offset: 2}
+- load_const: {address: 501, value: 2002}
+- write: {src: 502, ptr: 501}
+- read: {dest: 502, ptr: 500, offset: 3}
+- load_const: {address: 501, value: 2003}
+- write: {src: 502, ptr: 501}
+- read: {dest: 502, ptr: 500, offset: 4}
+- load_const: {address: 501, value: 2004}
+- write: {src: 502, ptr: 501}
