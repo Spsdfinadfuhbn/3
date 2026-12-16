@@ -1,0 +1,5 @@
+# Тесты из спецификации УВМ (вариант 21): 4 команды, 27 байт.
+- load_const: {address: 47, value: 373}
+- read: {dest: 780, ptr: 821, offset: 17}
+- write: {src: 788, ptr: 710}
+- abs: {offset: 5, src: 109, ptr: 693}
